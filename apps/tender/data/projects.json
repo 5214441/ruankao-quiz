@@ -199,7 +199,7 @@
     "isEpc": false,
     "isSecond": true,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-27T03:02:50+08:00"
+    "openingTimeCheckedAt": "2026-11-29T15:23:39+08:00"
   },
   {
     "id": "1b8436a258895475cd8ecfe3",
@@ -221,7 +221,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-27T03:02:52+08:00"
+    "openingTimeCheckedAt": "2026-11-29T15:23:41+08:00"
   },
   {
     "id": "620f11ae-bd97-432f-b394-ab6d8d04c9fe",
@@ -352,7 +352,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-27T03:02:54+08:00"
+    "openingTimeCheckedAt": "2026-11-29T15:23:42+08:00"
   },
   {
     "id": "0eff1869c87d5ab0b491f6b8",
