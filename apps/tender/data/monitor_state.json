@@ -5,6 +5,7 @@
     "00fa915e-0373-4f2b-8797-bd91c65a36ad",
     "0678875f-2fbe-4dac-bd16-63e4909aa472",
     "07142db0-6bfc-44ba-bdb5-9655a713a915",
+    "0b43c667c965880ab8b5ddc7",
     "0d40a4961abeddf6d2331c85",
     "0eff1869c87d5ab0b491f6b8",
     "14ffb9c5-6405-4f01-865d-748ab6fb5f40",
@@ -87,19 +88,27 @@
     "f73f02ca3b4127b6f111bce2",
     "f796949d-882c-46ae-a2e0-9c03ffbc0e47",
     "f91dc925688e608201c78ce4",
+    "f984d3682aeeb705bf932a1b",
     "fc18d342-fb69-4676-b4b6-b650236881a0"
   ],
-  "lastNotificationAt": "2026-11-28T02:59:48+08:00",
+  "lastNotificationAt": "2026-11-30T16:14:04+08:00",
   "lastFailureAlertDate": null,
   "lastBootstrapAt": "2026-07-25T14:02:42+08:00",
   "lastNotificationProjectIds": [
-    "20a81558257f0c1ca2b4d40d",
-    "de9f8576-edc4-4449-922e-b67809b3eaa7",
-    "9f52807d138f4239b48cef06"
+    "0b43c667c965880ab8b5ddc7",
+    "f984d3682aeeb705bf932a1b"
   ],
   "scopeVersion": "huoqiu-all-2026-11-radar3",
   "lastScopeBootstrapAt": "2026-11-23T23:34:54+08:00",
   "timeSnapshots": {
+    "0b43c667c965880ab8b5ddc7": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "f984d3682aeeb705bf932a1b": {
+      "deadline": "",
+      "openingTime": ""
+    },
     "7d0878a1f4f19159b52d7762": {
       "deadline": "",
       "openingTime": ""
