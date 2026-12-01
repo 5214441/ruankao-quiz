@@ -19,11 +19,13 @@
     "1e9078f9d3d5c26fb2f75048",
     "201ca46eb5c9d42751513adf",
     "20a81558257f0c1ca2b4d40d",
+    "222591fe-7f8b-424e-927c-9e5099d4d375",
     "2301b1f0-dbb1-4300-ad01-8135badd4d26",
     "27a01f69-f295-4268-aaf2-348a0d6c51cagzgg",
     "291531c8-a71f-4c2c-8b16-638b036e7f67",
     "32e46a12-2937-4bbf-b97d-4465c651e028gzgg",
     "374f335a0d17e5992f7e44e9",
+    "4033b238aab4fe85720a9548",
     "464812cfe02f800e516fca27",
     "4c265dd8-c901-49a8-b325-4b6dfe1d745d",
     "4c64442df6ff0ee81b30682a",
@@ -41,10 +43,12 @@
     "699abf8f-8b34-43d0-8844-9a5308b2705f",
     "6b8a67a5-d642-4c8a-a91c-0600f519afe3",
     "6bdf26d8-afb9-4f03-96e4-2f25922bccfc",
+    "6c685093-e944-4ff0-9f24-81a891f9b541",
     "7144c0ab-3a49-419b-877d-0456e2689e7f",
     "74fe0cbe-c59b-4d4f-9c37-ee48212839ab",
     "75e12cff-99fc-4303-8f95-389c406338b7",
     "77ce0d75bb91bd4afc400cd7",
+    "7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg",
     "79defefd-bb4e-43f0-b044-f64751d6f105",
     "7aa84d90-ba2d-46af-a89c-355cfe1bf639",
     "7ac85293-42da-4df5-adb2-71019425d808",
@@ -52,6 +56,7 @@
     "7cd8cafae06fbba22592ca6e",
     "7d0878a1f4f19159b52d7762",
     "7d40eef4-a4c7-46fa-a327-40738c056fe2gzgg",
+    "7d41d22bc387fe00dfdf168a",
     "7eaabb86-1d85-4c48-9b2b-b5e1d2d800b0",
     "85041b14-072e-4bd5-a654-8ae92a870545",
     "860dd34a-7899-4dbe-b60b-01584bbe29e1gzgg",
@@ -64,6 +69,7 @@
     "9f2f83f8-6973-4098-94d0-13d6abad5933gzgg",
     "9f52807d138f4239b48cef06",
     "a024e147-84df-4516-a7c1-fc4ce0cd77ef",
+    "a2e26bcebc8dd7d1d9fe987e",
     "a2ee8fdc-5b0b-4a6f-a991-e238998a3506",
     "a787954e-753a-42c9-b51a-083f9da72f09",
     "ad132db2-4000-49e6-83f3-17d06330c9c3",
@@ -78,17 +84,22 @@
     "c44893fa-409d-4da6-9755-ff836f174936",
     "c85afce8-3016-4389-b79f-b9fd9d82218c",
     "ccc8d015-5854-436d-8e1e-4560ad0ca3a5gzgg",
+    "d1c190228daac7269b4c0515",
     "d2187f9f7c76286b332356b3",
     "d2338ad222e3c4904dcef1bb",
+    "d380582603cd892900acc749",
     "d46960ab-7226-4237-8d13-15646c013738",
     "d7db7d457a73ae060c506fc3",
     "d816f2344be9372543e14624",
+    "db37118c87e4eb81c0ba75cc",
+    "dc0a04ee0ab299ade0fa810b",
     "dcfe9d54-2c3a-446f-b69f-2475dbb7f1b5",
     "dd086a08-9a56-48be-af87-f22d929f330a",
     "ddb2a1d4-21f7-478d-bebe-6eb6b64cf697",
     "de76a5c4-cd8e-4b0a-93e3-3c691566c918",
     "de9f8576-edc4-4449-922e-b67809b3eaa7",
     "e7c7fed1-ea96-46ca-9a92-8ac2f13f32eb",
+    "ea23aef958a034f4832a489a",
     "f5932563-9a15-49ba-bb7e-1e405609621f",
     "f5a1863ecad198fab7755f14",
     "f73f02ca3b4127b6f111bce2",
@@ -97,20 +108,65 @@
     "f984d3682aeeb705bf932a1b",
     "fc18d342-fb69-4676-b4b6-b650236881a0"
   ],
-  "lastNotificationAt": "2026-12-01T06:33:41+08:00",
+  "lastNotificationAt": "2026-12-02T00:09:08+08:00",
   "lastFailureAlertDate": null,
   "lastBootstrapAt": "2026-07-25T14:02:42+08:00",
   "lastNotificationProjectIds": [
-    "562ada62f5bfc542983b9220",
-    "01d7f39a5d79577a22203822",
-    "4c64442df6ff0ee81b30682a",
-    "04a16e5217e911bc071c512d",
-    "18202324-5028-4b4a-9c73-d3c78e27bee9gzgg",
-    "9f2f83f8-6973-4098-94d0-13d6abad5933gzgg"
+    "d380582603cd892900acc749",
+    "ea23aef958a034f4832a489a",
+    "d1c190228daac7269b4c0515",
+    "4033b238aab4fe85720a9548",
+    "222591fe-7f8b-424e-927c-9e5099d4d375",
+    "6c685093-e944-4ff0-9f24-81a891f9b541",
+    "7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg",
+    "a2e26bcebc8dd7d1d9fe987e",
+    "db37118c87e4eb81c0ba75cc",
+    "7d41d22bc387fe00dfdf168a",
+    "dc0a04ee0ab299ade0fa810b"
   ],
   "scopeVersion": "huoqiu-all-2026-11-radar3",
   "lastScopeBootstrapAt": "2026-11-23T23:34:54+08:00",
   "timeSnapshots": {
+    "d380582603cd892900acc749": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "ea23aef958a034f4832a489a": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "d1c190228daac7269b4c0515": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "4033b238aab4fe85720a9548": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "222591fe-7f8b-424e-927c-9e5099d4d375": {
+      "deadline": "2026-12-07T09:30:00+08:00",
+      "openingTime": "2026-12-07T09:30:00+08:00"
+    },
+    "6c685093-e944-4ff0-9f24-81a891f9b541": {
+      "deadline": "2026-12-07T10:30:00+08:00",
+      "openingTime": "2026-12-07T10:30:00+08:00"
+    },
+    "a2e26bcebc8dd7d1d9fe987e": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "db37118c87e4eb81c0ba75cc": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "7d41d22bc387fe00dfdf168a": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "dc0a04ee0ab299ade0fa810b": {
+      "deadline": "",
+      "openingTime": ""
+    },
     "562ada62f5bfc542983b9220": {
       "deadline": "",
       "openingTime": ""
