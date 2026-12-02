@@ -1,5 +1,91 @@
 [
   {
+    "id": "793cdfc3-388d-4c68-b986-c70c20d0cdec",
+    "noticeKind": "original",
+    "title": "霍邱县县域光储充一体化项目EPCO总承包招标公告",
+    "region": "霍邱县",
+    "category": "市政",
+    "publishDate": "2026-12-02",
+    "deadline": "2026-12-22T09:30:00+08:00",
+    "openingTime": "2026-12-22T09:30:00+08:00",
+    "budgetWan": 20997.45,
+    "score": 82,
+    "summary": "自动抓取的六安市公共资源交易中心工程建设公开招标。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "3.1投标人资质要求：同时具备：\n（1）具备工程设计电力行业（新能源发电）专业乙级资质或电力行业乙级及以上资质或工程设计综合资质甲级\n（2）具备电力工程施工总承包三级及以上资质和承装类、承修类、承试类均为三级及以上的承装（修、试）电力设施许可证，具备有效的安全生产许可证\n（本招标文件所述工程总承包项目均指投标人（或联合体成员）对工程设计、采购、施工或者设计、施工实行总承包，并对工程的质量、安全、工期和造价等全面负责的工程建设组织方式）\n3.3项目经理、设计负责人、施工负责人资格要求：\n（1）项目经理资格要求：投标人拟委任项目负责人须具有注册电气工程师执业资格或机电工程专业二级及以上建造师执业资格",
+    "tenderer": "霍邱县蓼阳综合能源服务有限公司",
+    "projectCode": "E341522001005159 统一交易标识码 A08-1234140076900449XQ-20261201-000929-2",
+    "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=793cdfc3-388d-4c68-b986-c70c20d0cdec&categorynum=001001002&relationguid=538d2ab5-abd5-43a8-81fb-480684e34658&categoryname=招标公告",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": true,
+    "isSecond": false,
+    "type": "工程建设公开招标"
+  },
+  {
+    "id": "d72c170a-88e6-4fa0-98b0-6a70ef90aa35",
+    "noticeKind": "original",
+    "title": "霍邱县人民医院新院区第十三批医疗设备采购项目招标公告",
+    "region": "霍邱县",
+    "category": "房建",
+    "publishDate": "2026-12-02",
+    "deadline": "2026-12-23T09:00:00+08:00",
+    "openingTime": "2026-12-23T09:00:00+08:00",
+    "budgetWan": 569.8,
+    "score": 86,
+    "summary": "自动抓取的六安市公共资源交易中心其他交易公告。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "9、是否接受联合体：本项目不接受联合体投标",
+    "tenderer": "信息",
+    "projectCode": "HQQT2026073 统一交易标识码 H02-1234140076900449XQ-20261202-000316-8",
+    "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=d72c170a-88e6-4fa0-98b0-6a70ef90aa35&categorynum=001005001&relationguid=c1c7783e-a271-4002-a6a6-2e0905274a5b&categoryname=交易公告",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "其他交易公告"
+  },
+  {
+    "id": "06e0a34736a528ad65bae058",
+    "noticeKind": "original",
+    "title": "西湖排灌站军圩进水闸水毁修复项目",
+    "region": "霍邱县",
+    "category": "水利",
+    "publishDate": "2026-12-02",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 87.113072,
+    "score": 80,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县排灌管理总站 代理机构名称 华瑞国际工程咨询集团有限公司",
+    "projectCode": "HXJY1110001067787 交易项目类型 工程类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008001/20261202/6451476e-7743-4891-abc2-3e78d0d5b29e.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "非进场发包",
+    "openingTimeCheckedAt": "2026-12-03T05:41:16+08:00"
+  },
+  {
+    "id": "ea3dc29f1d143eaa8b32baf5",
+    "noticeKind": "original",
+    "title": "霍邱县非现场交通违法图片处理专项服务",
+    "region": "霍邱县",
+    "category": "服务",
+    "publishDate": "2026-12-02",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 49.8,
+    "score": 73,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县公安局 代理机构名称 安徽云洛工程造价咨询有限公司",
+    "projectCode": "HXJY1110001067778 交易项目类型 服务类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008001/20261202/1d3d6b71-86f8-427c-98b3-1324b99855a9.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "非进场发包",
+    "openingTimeCheckedAt": "2026-12-03T05:41:18+08:00"
+  },
+  {
     "id": "6c685093-e944-4ff0-9f24-81a891f9b541",
     "noticeKind": "original",
     "title": "【采购公告】霍邱县淮安新园公办托育中心内部设施采购项目（四次）",
@@ -261,7 +347,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:48+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:19+08:00"
   },
   {
     "id": "f984d3682aeeb705bf932a1b",
@@ -283,7 +369,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:49+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:21+08:00"
   },
   {
     "id": "9f2f83f8-6973-4098-94d0-13d6abad5933gzgg",
@@ -442,7 +528,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T01:49:31+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:23+08:00"
   },
   {
     "id": "7d0878a1f4f19159b52d7762",
@@ -464,7 +550,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T01:49:33+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:24+08:00"
   },
   {
     "id": "d2338ad222e3c4904dcef1bb",
@@ -486,7 +572,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T01:49:34+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:26+08:00"
   },
   {
     "id": "de9f8576-edc4-4449-922e-b67809b3eaa7",
@@ -538,7 +624,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:51+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:28+08:00"
   },
   {
     "id": "9f52807d138f4239b48cef06",
@@ -560,7 +646,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:52+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:29+08:00"
   },
   {
     "id": "374f335a0d17e5992f7e44e9",
@@ -705,7 +791,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:54+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:31+08:00"
   },
   {
     "id": "7cd8cafae06fbba22592ca6e",
@@ -727,7 +813,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:56+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:33+08:00"
   },
   {
     "id": "d2187f9f7c76286b332356b3",
@@ -749,7 +835,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-11-30T16:13:58+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:34+08:00"
   },
   {
     "id": "d7db7d457a73ae060c506fc3",

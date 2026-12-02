@@ -6,6 +6,7 @@
     "01d7f39a5d79577a22203822",
     "04a16e5217e911bc071c512d",
     "0678875f-2fbe-4dac-bd16-63e4909aa472",
+    "06e0a34736a528ad65bae058",
     "07142db0-6bfc-44ba-bdb5-9655a713a915",
     "0b43c667c965880ab8b5ddc7",
     "0d40a4961abeddf6d2331c85",
@@ -49,6 +50,7 @@
     "75e12cff-99fc-4303-8f95-389c406338b7",
     "77ce0d75bb91bd4afc400cd7",
     "7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg",
+    "793cdfc3-388d-4c68-b986-c70c20d0cdec",
     "79defefd-bb4e-43f0-b044-f64751d6f105",
     "7aa84d90-ba2d-46af-a89c-355cfe1bf639",
     "7ac85293-42da-4df5-adb2-71019425d808",
@@ -89,6 +91,7 @@
     "d2338ad222e3c4904dcef1bb",
     "d380582603cd892900acc749",
     "d46960ab-7226-4237-8d13-15646c013738",
+    "d72c170a-88e6-4fa0-98b0-6a70ef90aa35",
     "d7db7d457a73ae060c506fc3",
     "d816f2344be9372543e14624",
     "db37118c87e4eb81c0ba75cc",
@@ -100,6 +103,7 @@
     "de9f8576-edc4-4449-922e-b67809b3eaa7",
     "e7c7fed1-ea96-46ca-9a92-8ac2f13f32eb",
     "ea23aef958a034f4832a489a",
+    "ea3dc29f1d143eaa8b32baf5",
     "f5932563-9a15-49ba-bb7e-1e405609621f",
     "f5a1863ecad198fab7755f14",
     "f73f02ca3b4127b6f111bce2",
@@ -108,25 +112,34 @@
     "f984d3682aeeb705bf932a1b",
     "fc18d342-fb69-4676-b4b6-b650236881a0"
   ],
-  "lastNotificationAt": "2026-12-02T00:09:08+08:00",
+  "lastNotificationAt": "2026-12-03T05:41:36+08:00",
   "lastFailureAlertDate": null,
   "lastBootstrapAt": "2026-07-25T14:02:42+08:00",
   "lastNotificationProjectIds": [
-    "d380582603cd892900acc749",
-    "ea23aef958a034f4832a489a",
-    "d1c190228daac7269b4c0515",
-    "4033b238aab4fe85720a9548",
-    "222591fe-7f8b-424e-927c-9e5099d4d375",
-    "6c685093-e944-4ff0-9f24-81a891f9b541",
-    "7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg",
-    "a2e26bcebc8dd7d1d9fe987e",
-    "db37118c87e4eb81c0ba75cc",
-    "7d41d22bc387fe00dfdf168a",
-    "dc0a04ee0ab299ade0fa810b"
+    "d72c170a-88e6-4fa0-98b0-6a70ef90aa35",
+    "793cdfc3-388d-4c68-b986-c70c20d0cdec",
+    "06e0a34736a528ad65bae058",
+    "ea3dc29f1d143eaa8b32baf5"
   ],
   "scopeVersion": "huoqiu-all-2026-11-radar3",
   "lastScopeBootstrapAt": "2026-11-23T23:34:54+08:00",
   "timeSnapshots": {
+    "d72c170a-88e6-4fa0-98b0-6a70ef90aa35": {
+      "deadline": "2026-12-23T09:00:00+08:00",
+      "openingTime": "2026-12-23T09:00:00+08:00"
+    },
+    "793cdfc3-388d-4c68-b986-c70c20d0cdec": {
+      "deadline": "2026-12-22T09:30:00+08:00",
+      "openingTime": "2026-12-22T09:30:00+08:00"
+    },
+    "06e0a34736a528ad65bae058": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "ea3dc29f1d143eaa8b32baf5": {
+      "deadline": "",
+      "openingTime": ""
+    },
     "d380582603cd892900acc749": {
       "deadline": "",
       "openingTime": ""

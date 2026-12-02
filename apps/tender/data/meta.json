@@ -1,15 +1,15 @@
 {
   "version": "2.1.0",
   "success": true,
-  "updatedAt": "2026-12-02T00:09:07+08:00",
-  "lastAttemptAt": "2026-12-02T00:09:07+08:00",
-  "lastAttemptStatus": "自动更新成功：抓取 23 条，本次新增 11 条。",
+  "updatedAt": "2026-12-03T05:41:34+08:00",
+  "lastAttemptAt": "2026-12-03T05:41:34+08:00",
+  "lastAttemptStatus": "自动更新成功：抓取 22 条，本次新增 4 条。",
   "sourceName": "六安市公共资源交易中心",
   "sourceUrl": "https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html",
   "usedSource": "requests+playwright",
-  "count": 260,
-  "newCount": 11,
-  "status": "自动更新成功，本次新增 11 个项目",
+  "count": 264,
+  "newCount": 4,
+  "status": "自动更新成功，本次新增 4 个项目",
   "updateSchedule": "每天北京时间09:17和11:17",
   "sourceDiagnostics": [
     {
@@ -23,7 +23,7 @@
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/",
       "httpStatus": 200,
-      "bytes": 509117,
+      "bytes": 509448,
       "candidateCount": 136
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html",
       "httpStatus": 200,
       "title": "六安市公共资源交易中心",
-      "bodyTextLength": 1359,
+      "bodyTextLength": 1348,
       "rawAnchorCount": 10,
       "candidateCount": 10
     },
@@ -40,43 +40,47 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html",
       "httpStatus": 200,
       "title": "六安市公共资源交易中心",
-      "bodyTextLength": 1289,
+      "bodyTextLength": 1313,
       "rawAnchorCount": 10,
-      "candidateCount": 2
+      "candidateCount": 1
     },
     {
       "mode": "playwright",
       "url": "https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html",
       "httpStatus": 200,
       "title": "六安市公共资源交易中心",
-      "bodyTextLength": 1330,
+      "bodyTextLength": 1325,
       "rawAnchorCount": 10,
-      "candidateCount": 7
+      "candidateCount": 6
     },
     {
       "mode": "playwright",
       "url": "https://ggzy.luan.gov.cn/jyxx/001008/jysearch.html",
       "httpStatus": 200,
       "title": "六安市公共资源交易中心",
-      "bodyTextLength": 1043,
+      "bodyTextLength": 1224,
       "rawAnchorCount": 10,
-      "candidateCount": 9
+      "candidateCount": 2
     },
     {
       "mode": "playwright",
       "url": "https://ggzy.luan.gov.cn/jyxx/jysearch.html",
       "httpStatus": 200,
       "title": "六安市公共资源交易中心",
-      "bodyTextLength": 1044,
+      "bodyTextLength": 1149,
       "rawAnchorCount": 10,
       "candidateCount": 0
     },
     {
       "mode": "playwright",
       "url": "https://ggzy.luan.gov.cn/",
-      "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ggzy.luan.gov.cn/\", waiting until \"domcontentloaded\"\n"
+      "httpStatus": 200,
+      "title": "六安市公共资源交易中心",
+      "bodyTextLength": 2356,
+      "rawAnchorCount": 410,
+      "candidateCount": 134
     }
   ],
-  "openingTimeBackfillChecked": 11,
+  "openingTimeBackfillChecked": 12,
   "openingTimeBackfillResolved": 0
 }
