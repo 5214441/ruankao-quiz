@@ -23,7 +23,9 @@
     "222591fe-7f8b-424e-927c-9e5099d4d375",
     "2301b1f0-dbb1-4300-ad01-8135badd4d26",
     "27a01f69-f295-4268-aaf2-348a0d6c51cagzgg",
+    "28cb7b2eb5c33faa6f6d04fb",
     "291531c8-a71f-4c2c-8b16-638b036e7f67",
+    "2ed50ba3beba60e7a9cf416b",
     "32e46a12-2937-4bbf-b97d-4465c651e028gzgg",
     "374f335a0d17e5992f7e44e9",
     "4033b238aab4fe85720a9548",
@@ -45,6 +47,8 @@
     "6b8a67a5-d642-4c8a-a91c-0600f519afe3",
     "6bdf26d8-afb9-4f03-96e4-2f25922bccfc",
     "6c685093-e944-4ff0-9f24-81a891f9b541",
+    "6df9b2b8-785f-4eaf-94a3-69bd233808b3",
+    "7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg",
     "7144c0ab-3a49-419b-877d-0456e2689e7f",
     "74fe0cbe-c59b-4d4f-9c37-ee48212839ab",
     "75e12cff-99fc-4303-8f95-389c406338b7",
@@ -112,18 +116,26 @@
     "f984d3682aeeb705bf932a1b",
     "fc18d342-fb69-4676-b4b6-b650236881a0"
   ],
-  "lastNotificationAt": "2026-12-03T05:41:36+08:00",
+  "lastNotificationAt": "2026-12-04T21:54:40+08:00",
   "lastFailureAlertDate": null,
   "lastBootstrapAt": "2026-07-25T14:02:42+08:00",
   "lastNotificationProjectIds": [
-    "d72c170a-88e6-4fa0-98b0-6a70ef90aa35",
-    "793cdfc3-388d-4c68-b986-c70c20d0cdec",
-    "06e0a34736a528ad65bae058",
-    "ea3dc29f1d143eaa8b32baf5"
+    "6df9b2b8-785f-4eaf-94a3-69bd233808b3",
+    "28cb7b2eb5c33faa6f6d04fb",
+    "7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg",
+    "2ed50ba3beba60e7a9cf416b"
   ],
   "scopeVersion": "huoqiu-all-2026-11-radar3",
   "lastScopeBootstrapAt": "2026-11-23T23:34:54+08:00",
   "timeSnapshots": {
+    "6df9b2b8-785f-4eaf-94a3-69bd233808b3": {
+      "deadline": "2026-12-28T09:00:00+08:00",
+      "openingTime": "2026-12-28T09:00:00+08:00"
+    },
+    "28cb7b2eb5c33faa6f6d04fb": {
+      "deadline": "",
+      "openingTime": ""
+    },
     "d72c170a-88e6-4fa0-98b0-6a70ef90aa35": {
       "deadline": "2026-12-23T09:00:00+08:00",
       "openingTime": "2026-12-23T09:00:00+08:00"
@@ -161,8 +173,8 @@
       "openingTime": "2026-12-07T09:30:00+08:00"
     },
     "6c685093-e944-4ff0-9f24-81a891f9b541": {
-      "deadline": "2026-12-07T10:30:00+08:00",
-      "openingTime": "2026-12-07T10:30:00+08:00"
+      "deadline": "2026-12-10T09:00:00+08:00",
+      "openingTime": "2026-12-10T09:00:00+08:00"
     },
     "a2e26bcebc8dd7d1d9fe987e": {
       "deadline": "",
@@ -391,10 +403,6 @@
     "933eac00-786d-4f09-8085-45675c08989f": {
       "deadline": "2026-10-09T10:00:00+08:00",
       "openingTime": "2026-10-09T10:00:00+08:00"
-    },
-    "ad132db2-4000-49e6-83f3-17d06330c9c3": {
-      "deadline": "2026-09-28T10:00:00+08:00",
-      "openingTime": "2026-09-28T10:00:00+08:00"
     }
   }
 }

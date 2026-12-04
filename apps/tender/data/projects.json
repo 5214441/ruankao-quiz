@@ -1,5 +1,126 @@
 [
   {
+    "id": "6df9b2b8-785f-4eaf-94a3-69bd233808b3",
+    "noticeKind": "original",
+    "title": "霍邱县城镇污水处理及管网建设补短板项目--石店镇污水管网提升改造工程招标公告",
+    "region": "霍邱县",
+    "category": "市政",
+    "publishDate": "2026-12-04",
+    "deadline": "2026-12-28T09:00:00+08:00",
+    "openingTime": "2026-12-28T09:00:00+08:00",
+    "budgetWan": 514.854186,
+    "score": 86,
+    "summary": "自动抓取的六安市公共资源交易中心工程建设公开招标。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "3.1 投标人资质要求：投标人须具备[市政公用工程施工总承包·市政公用工程施工总承包三级](含)以上资质，且具备有效的安全生产许可证（相关法律法规规章等明确不再颁发“安全生产许可证”的除外）\n3.3 项目经理资格：投标人拟委任项目经理须具备[注册二级建造师·市政公用工程](含)以上资格，具备有效的安全生产考核合格(B类)证书\n3.4 项目经理业绩：不要求\n3.6本次招标是否接受联合体投标：接受，联合体投标应满足下列要求：①联合体各方应按招标文件提供的格式签订联合体协议书，明确联合体牵头人和各方权利义务\n②由同一专业的单位组成的联合体，按照资质等级较低的单位确定资质等级\n③联合体各方不得再以自己名义单独或参加其他联合体在本项目投标",
+    "tenderer": "霍邱县石店镇人民政府",
+    "projectCode": "E341522001005158 统一交易标识码 A02-1234140076900449XQ-20261203-000931-9",
+    "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=6df9b2b8-785f-4eaf-94a3-69bd233808b3&categorynum=001001002&relationguid=2a3ffc31-36b6-4481-a1a6-0f14b70e9a40&categoryname=招标公告",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "工程建设公开招标"
+  },
+  {
+    "id": "7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg",
+    "noticeKind": "change",
+    "title": "【采购文件澄清与修改】霍邱县淮安新园公办托育中心内部设施采购项目（四次）更正公告",
+    "region": "霍邱县",
+    "category": "政府采购",
+    "publishDate": "2026-12-04",
+    "deadline": "2026-12-10T09:00:00+08:00",
+    "openingTime": "2026-12-10T09:00:00+08:00",
+    "budgetWan": null,
+    "score": 73,
+    "summary": "自动抓取的六安市公共资源交易中心政府采购澄清变更。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "信息",
+    "projectCode": "JC34152220260284号-重3 统一交易标识码 D01-1234140076900449XQ-20261201-000858-9",
+    "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "政府采购澄清变更",
+    "revisedTimes": {
+      "openingTime": "2026-12-10T09:00:00+08:00",
+      "deadline": "2026-12-10T09:00:00+08:00"
+    },
+    "relatedProjectId": "6c685093-e944-4ff0-9f24-81a891f9b541",
+    "relatedProjectTitle": "【采购公告】霍邱县淮安新园公办托育中心内部设施采购项目（四次）"
+  },
+  {
+    "id": "28cb7b2eb5c33faa6f6d04fb",
+    "noticeKind": "original",
+    "title": "霍邱县冯井镇产业发展项目附属工程",
+    "region": "霍邱县",
+    "category": "其他工程",
+    "publishDate": "2026-12-04",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 59.533531,
+    "score": 76,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县冯井镇人民政府 代理机构名称 安徽国汉建设监理咨询有限公司",
+    "projectCode": "HXJY1110001067929 交易项目类型 工程类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008001/20261204/e4da5f7f-a9eb-45ba-87f8-13ef4265db87.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "非进场发包",
+    "openingTimeCheckedAt": "2026-12-04T21:54:19+08:00"
+  },
+  {
+    "id": "7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg",
+    "noticeKind": "change",
+    "title": "【采购文件澄清与修改】霍邱二中报告厅礼堂椅、高中部食堂餐桌椅采购项目更正公告（二次）",
+    "region": "霍邱县",
+    "category": "政府采购",
+    "publishDate": "2026-12-03",
+    "deadline": "2026-12-09T09:30:00+08:00",
+    "openingTime": "2026-12-09T09:30:00+08:00",
+    "budgetWan": null,
+    "score": 76,
+    "summary": "自动抓取的六安市公共资源交易中心政府采购澄清变更。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "信息",
+    "projectCode": "JC34152220260509号 统一交易标识码 D01-1234140076900449XQ-20261126-000844-2",
+    "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg&categorynum=001002002&relationguid=7892e921-7e6c-4cf4-8529-2b81717d4f4b&categoryname=澄清与修改",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": true,
+    "type": "政府采购澄清变更",
+    "revisedTimes": {
+      "openingTime": "2026-12-09T09:30:00+08:00",
+      "deadline": "2026-12-09T09:30:00+08:00"
+    },
+    "relatedProjectId": "de9f8576-edc4-4449-922e-b67809b3eaa7",
+    "relatedProjectTitle": "【采购公告】霍邱二中报告厅礼堂椅、高中部食堂餐桌椅采购项目"
+  },
+  {
+    "id": "2ed50ba3beba60e7a9cf416b",
+    "noticeKind": "change",
+    "title": "霍邱县第二中学2026年“多校联合”校服采购项目",
+    "region": "霍邱县",
+    "category": "其他工程",
+    "publishDate": "2026-12-03",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 179.034,
+    "score": 73,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包变更。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县第二中学 代理机构名称 安徽新国工程造价咨询有限公司",
+    "projectCode": "HXJY1110001067632 交易项目类型 货物类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008005/20261203/f5318d78-85c8-4a10-b08f-29e04c856b9d.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "非进场发包变更",
+    "revisedTimes": {},
+    "relatedProjectId": "9f52807d138f4239b48cef06",
+    "relatedProjectTitle": "霍邱县第二中学2026年“多校联合”校服采购项目"
+  },
+  {
     "id": "793cdfc3-388d-4c68-b986-c70c20d0cdec",
     "noticeKind": "original",
     "title": "霍邱县县域光储充一体化项目EPCO总承包招标公告",
@@ -92,8 +213,8 @@
     "region": "霍邱县",
     "category": "政府采购",
     "publishDate": "2026-12-01",
-    "deadline": "2026-12-07T10:30:00+08:00",
-    "openingTime": "2026-12-07T10:30:00+08:00",
+    "deadline": "2026-12-10T09:00:00+08:00",
+    "openingTime": "2026-12-10T09:00:00+08:00",
     "budgetWan": 73.42,
     "score": 73,
     "summary": "自动抓取的六安市公共资源交易中心政府采购。请进入原公告核对完整范围、资质、评标办法和截止时间。",
@@ -104,7 +225,22 @@
     "sourceName": "六安市公共资源交易中心",
     "isEpc": false,
     "isSecond": false,
-    "type": "政府采购"
+    "type": "政府采购",
+    "deadlineSourceUrl": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
+    "openingTimeSourceUrl": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
+    "changeNotices": [
+      {
+        "id": "7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg",
+        "title": "【采购文件澄清与修改】霍邱县淮安新园公办托育中心内部设施采购项目（四次）更正公告",
+        "date": "2026-12-04",
+        "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
+        "deadlineBefore": "2026-12-07T10:30:00+08:00",
+        "deadlineAfter": "2026-12-10T09:00:00+08:00",
+        "openingTimeBefore": "2026-12-07T10:30:00+08:00",
+        "openingTimeAfter": "2026-12-10T09:00:00+08:00"
+      }
+    ],
+    "lastChangeDate": "2026-12-04"
   },
   {
     "id": "222591fe-7f8b-424e-927c-9e5099d4d375",
@@ -128,30 +264,6 @@
     "type": "政府采购"
   },
   {
-    "id": "7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg",
-    "noticeKind": "change",
-    "title": "【采购文件澄清与修改】霍邱二中报告厅礼堂椅、高中部食堂餐桌椅采购项目更正公告",
-    "region": "霍邱县",
-    "category": "政府采购",
-    "publishDate": "2026-12-01",
-    "deadline": null,
-    "openingTime": null,
-    "budgetWan": null,
-    "score": 73,
-    "summary": "自动抓取的六安市公共资源交易中心政府采购澄清变更。请进入原公告核对完整范围、资质、评标办法和截止时间。",
-    "qualification": "",
-    "tenderer": "信息",
-    "projectCode": "JC34152220260509号 统一交易标识码 D01-1234140076900449XQ-20261126-000844-2",
-    "url": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7892e921-7e6c-4cf4-8529-2b81717d4f4bgzgg&categorynum=001002002&relationguid=7892e921-7e6c-4cf4-8529-2b81717d4f4b&categoryname=澄清与修改",
-    "sourceName": "六安市公共资源交易中心",
-    "isEpc": false,
-    "isSecond": false,
-    "type": "政府采购澄清变更",
-    "revisedTimes": {},
-    "relatedProjectId": "de9f8576-edc4-4449-922e-b67809b3eaa7",
-    "relatedProjectTitle": "【采购公告】霍邱二中报告厅礼堂椅、高中部食堂餐桌椅采购项目"
-  },
-  {
     "id": "d380582603cd892900acc749",
     "noticeKind": "original",
     "title": "霍邱县2025年高标准农田建设项目分类分级评价服务",
@@ -171,7 +283,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:08:50+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:21+08:00"
   },
   {
     "id": "a2e26bcebc8dd7d1d9fe987e",
@@ -193,7 +305,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:08:52+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:23+08:00"
   },
   {
     "id": "dc0a04ee0ab299ade0fa810b",
@@ -215,7 +327,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:08:53+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:24+08:00"
   },
   {
     "id": "db37118c87e4eb81c0ba75cc",
@@ -237,7 +349,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:08:55+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:26+08:00"
   },
   {
     "id": "7d41d22bc387fe00dfdf168a",
@@ -259,7 +371,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:08:57+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:28+08:00"
   },
   {
     "id": "ea23aef958a034f4832a489a",
@@ -281,7 +393,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:08:59+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:29+08:00"
   },
   {
     "id": "d1c190228daac7269b4c0515",
@@ -303,7 +415,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:09:00+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:31+08:00"
   },
   {
     "id": "4033b238aab4fe85720a9548",
@@ -325,7 +437,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:09:02+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:33+08:00"
   },
   {
     "id": "0b43c667c965880ab8b5ddc7",
@@ -440,7 +552,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-01T06:33:33+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:35+08:00"
   },
   {
     "id": "562ada62f5bfc542983b9220",
@@ -462,7 +574,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-01T06:33:34+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:36+08:00"
   },
   {
     "id": "04a16e5217e911bc071c512d",
@@ -484,7 +596,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-01T06:33:36+08:00"
+    "openingTimeCheckedAt": "2026-12-04T21:54:38+08:00"
   },
   {
     "id": "4c64442df6ff0ee81b30682a",
@@ -646,7 +758,16 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:29+08:00"
+    "openingTimeCheckedAt": "2026-12-03T05:41:29+08:00",
+    "changeNotices": [
+      {
+        "id": "2ed50ba3beba60e7a9cf416b",
+        "title": "霍邱县第二中学2026年“多校联合”校服采购项目",
+        "date": "2026-12-03",
+        "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008005/20261203/f5318d78-85c8-4a10-b08f-29e04c856b9d.html"
+      }
+    ],
+    "lastChangeDate": "2026-12-03"
   },
   {
     "id": "374f335a0d17e5992f7e44e9",
