@@ -4,12 +4,14 @@
   "known": [
     "001d0330d53d3244d363f9d7",
     "0d8f0f1ee640bd840abf29f3",
+    "1219a81a799215220ef1c3cb",
     "1a3747ced9ecad4a7286f376",
     "2b753f3d6601ed60341a1ae8",
     "2bf682d65155c0cd729880fe",
     "3897f8556a4bdc20ba92e304",
     "422a27193fbd98d56eedcf64",
     "44d92f2ae0b27ae4b636fc7e",
+    "46fc15c33117a2481d4b885b",
     "4be4fad707fa9d1390a0fa68",
     "5228767ace9dd29541aecbcb",
     "5c942b632dd7e8f261a0f99c",
@@ -31,6 +33,7 @@
     "c5aace2b88b9c743d3a9ba13",
     "c986c70811e6a5f86562f61f",
     "cb9ed6f1f35fde13bec2279d",
+    "ce1409385b5b593ddd1dbec3",
     "db092d0cb73fccb9d9dc431f",
     "db999c86be95f6b7e94eff61",
     "def2ae8c4da0faf269345d2b",
@@ -38,6 +41,6 @@
     "e4c52a2cb17bd5d78495bd34",
     "e613111b58cdbb3a41c655b5"
   ],
-  "lastNotificationAt": "2026-12-02T00:12:11+08:00",
+  "lastNotificationAt": "2026-12-04T21:59:33+08:00",
   "baselineAt": "2026-11-24T00:07:56+08:00"
 }

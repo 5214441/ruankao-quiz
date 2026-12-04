@@ -1,6 +1,51 @@
 {
   "projects": [
     {
+      "id": "6a4ad407aea0454468b2",
+      "kind": "result",
+      "title": "霍邱县蝎子山舞台搭建及户外LED显示屏安装工程",
+      "projectCode": "HXJY1110001067468",
+      "segmentCode": "",
+      "region": "霍邱县",
+      "category": "其他",
+      "publishDate": "2026-12-04",
+      "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008002/20261204/bf27ef46-e634-44b0-b8ee-56487a49a0c3.html",
+      "openingTime": "",
+      "quotes": [],
+      "winner": "安徽繁景建设工程有限公司",
+      "winningYuan": 495125.23
+    },
+    {
+      "id": "592e09b10caea35cee95",
+      "kind": "result",
+      "title": "霍邱县城西湖乡安置区综合治理项目",
+      "projectCode": "HXJY1110001067452",
+      "segmentCode": "",
+      "region": "霍邱县",
+      "category": "其他",
+      "publishDate": "2026-12-04",
+      "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008002/20261204/d0511aad-e0d0-424a-902f-c05d84550260.html",
+      "openingTime": "",
+      "quotes": [],
+      "winner": "",
+      "winningYuan": null
+    },
+    {
+      "id": "3a3683614d8a82087025",
+      "kind": "result",
+      "title": "科创园厂房窗帘采购安装项目",
+      "projectCode": "HXJY1110001067348",
+      "segmentCode": "",
+      "region": "霍邱县",
+      "category": "房建",
+      "publishDate": "2026-12-04",
+      "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008002/20261204/4c708891-61b7-4759-8f6e-a896b823d041.html",
+      "openingTime": "",
+      "quotes": [],
+      "winner": "合肥好一帘窗饰有限公司",
+      "winningYuan": 149000.0
+    },
+    {
       "id": "12eab6814a3a93a5bd7a",
       "kind": "result",
       "title": "扈胡镇2026年“慈善一日捐”陡六路和平段小圩路口至粉坊组主干道扩宽项目",
@@ -3416,15 +3461,15 @@
   ],
   "meta": {
     "version": "1.0.0",
-    "updatedAt": "2026-12-03T05:44:48+08:00",
+    "updatedAt": "2026-12-04T21:59:31+08:00",
     "source": "https://ggzy.luan.gov.cn",
-    "records": 35,
+    "records": 38,
     "openingRecords": 4,
     "quoteRows": 96,
     "companies": 96,
-    "newOrUpdated": 0,
-    "fetchErrors": 0,
-    "status": "沿用已有记录",
+    "newOrUpdated": 3,
+    "fetchErrors": 1,
+    "status": "已更新",
     "coverage": "霍邱县；仅已公开且成功采集的官方页面，不能代表全部投标活动"
   }
 }
