@@ -182,7 +182,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:16+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:39+08:00"
   },
   {
     "id": "ea3dc29f1d143eaa8b32baf5",
@@ -204,7 +204,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:18+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:41+08:00"
   },
   {
     "id": "6c685093-e944-4ff0-9f24-81a891f9b541",
@@ -226,8 +226,6 @@
     "isEpc": false,
     "isSecond": false,
     "type": "政府采购",
-    "deadlineSourceUrl": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
-    "openingTimeSourceUrl": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
     "changeNotices": [
       {
         "id": "7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg",
@@ -240,7 +238,9 @@
         "openingTimeAfter": "2026-12-10T09:00:00+08:00"
       }
     ],
-    "lastChangeDate": "2026-12-04"
+    "lastChangeDate": "2026-12-04",
+    "deadlineSourceUrl": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改",
+    "openingTimeSourceUrl": "https://ggzy.luan.gov.cn/jyxxparentDetail.html?infoid=7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg&categorynum=001002002&relationguid=7014a9a0-5662-48af-b197-f9eed2dc12c2&categoryname=澄清与修改"
   },
   {
     "id": "222591fe-7f8b-424e-927c-9e5099d4d375",
@@ -459,7 +459,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:19+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:43+08:00"
   },
   {
     "id": "f984d3682aeeb705bf932a1b",
@@ -481,7 +481,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:21+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:44+08:00"
   },
   {
     "id": "9f2f83f8-6973-4098-94d0-13d6abad5933gzgg",
@@ -618,7 +618,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-01T06:33:37+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:46+08:00"
   },
   {
     "id": "d816f2344be9372543e14624",
@@ -640,7 +640,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:23+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:47+08:00"
   },
   {
     "id": "7d0878a1f4f19159b52d7762",
@@ -662,7 +662,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:24+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:49+08:00"
   },
   {
     "id": "d2338ad222e3c4904dcef1bb",
@@ -684,7 +684,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:26+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:50+08:00"
   },
   {
     "id": "de9f8576-edc4-4449-922e-b67809b3eaa7",
@@ -736,7 +736,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:28+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:52+08:00"
   },
   {
     "id": "9f52807d138f4239b48cef06",
@@ -758,7 +758,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-03T05:41:29+08:00",
+    "openingTimeCheckedAt": "2026-12-05T15:44:54+08:00",
     "changeNotices": [
       {
         "id": "2ed50ba3beba60e7a9cf416b",
@@ -789,7 +789,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-01T06:33:39+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:56+08:00"
   },
   {
     "id": "860dd34a-7899-4dbe-b60b-01584bbe29e1gzgg",
@@ -838,7 +838,7 @@
     "isEpc": false,
     "isSecond": true,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-02T00:09:04+08:00"
+    "openingTimeCheckedAt": "2026-12-05T15:44:57+08:00"
   },
   {
     "id": "1b8436a258895475cd8ecfe3",
