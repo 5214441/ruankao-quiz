@@ -1,5 +1,71 @@
 [
   {
+    "id": "f2e07d276f975c5e984e2488",
+    "noticeKind": "original",
+    "title": "霍邱县城西湖乡安置区综合治理项目（二次）",
+    "region": "霍邱县",
+    "category": "其他工程",
+    "publishDate": "2026-12-07",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 39.521552,
+    "score": 76,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县城西湖乡人民政府 代理机构名称 安徽中宸项目管理咨询有限公司",
+    "projectCode": "HXJY1110001068014 交易项目类型 工程类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008001/20261207/9c6d6039-dc06-4f93-a66a-1cb67597e5bc.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": true,
+    "type": "非进场发包",
+    "openingTimeCheckedAt": "2026-12-07T16:06:27+08:00"
+  },
+  {
+    "id": "50b028c194e7a44a497a7ae4",
+    "noticeKind": "original",
+    "title": "霍邱县孟集镇双岗村绣花厂装饰工程",
+    "region": "霍邱县",
+    "category": "其他工程",
+    "publishDate": "2026-12-07",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 35.942316,
+    "score": 73,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县孟集镇双岗村股份经济合作社 代理机构名称 华智建造价咨询有限公司",
+    "projectCode": "HXJY1110001068007 交易项目类型 工程类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008001/20261207/56251d4f-d6c1-4035-b242-b1a62cf4b379.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "非进场发包",
+    "openingTimeCheckedAt": "2026-12-07T16:06:31+08:00"
+  },
+  {
+    "id": "a011ba9fb79f4704800c1e79",
+    "noticeKind": "change",
+    "title": "霍邱县国土绿化试点示范项目增量工程作业设计项目",
+    "region": "霍邱县",
+    "category": "其他工程",
+    "publishDate": "2026-12-07",
+    "deadline": null,
+    "openingTime": null,
+    "budgetWan": 7.0,
+    "score": 58,
+    "summary": "自动抓取的六安市公共资源交易中心非进场发包变更。请进入原公告核对完整范围、资质、评标办法和截止时间。",
+    "qualification": "",
+    "tenderer": "霍邱县林业发展中心 代理机构名称 安徽新国工程造价咨询有限公司",
+    "projectCode": "HXJY1110001067917 交易项目类型 服务类",
+    "url": "https://ggzy.luan.gov.cn/jyxx/001008/001008005/20261207/4bca5ec8-468d-494a-97b4-c64ebca7f0bb.html",
+    "sourceName": "六安市公共资源交易中心",
+    "isEpc": false,
+    "isSecond": false,
+    "type": "非进场发包变更",
+    "revisedTimes": {}
+  },
+  {
     "id": "6df9b2b8-785f-4eaf-94a3-69bd233808b3",
     "noticeKind": "original",
     "title": "霍邱县城镇污水处理及管网建设补短板项目--石店镇污水管网提升改造工程招标公告",
@@ -182,7 +248,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:39+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:33+08:00"
   },
   {
     "id": "ea3dc29f1d143eaa8b32baf5",
@@ -204,7 +270,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:41+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:35+08:00"
   },
   {
     "id": "6c685093-e944-4ff0-9f24-81a891f9b541",
@@ -459,7 +525,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:43+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:36+08:00"
   },
   {
     "id": "f984d3682aeeb705bf932a1b",
@@ -481,7 +547,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:44+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:38+08:00"
   },
   {
     "id": "9f2f83f8-6973-4098-94d0-13d6abad5933gzgg",
@@ -618,7 +684,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:46+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:40+08:00"
   },
   {
     "id": "d816f2344be9372543e14624",
@@ -640,7 +706,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:47+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:41+08:00"
   },
   {
     "id": "7d0878a1f4f19159b52d7762",
@@ -662,7 +728,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:49+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:43+08:00"
   },
   {
     "id": "d2338ad222e3c4904dcef1bb",
@@ -684,7 +750,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:50+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:45+08:00"
   },
   {
     "id": "de9f8576-edc4-4449-922e-b67809b3eaa7",
@@ -736,7 +802,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:52+08:00"
+    "openingTimeCheckedAt": "2026-12-07T16:06:47+08:00"
   },
   {
     "id": "9f52807d138f4239b48cef06",
@@ -758,7 +824,7 @@
     "isEpc": false,
     "isSecond": false,
     "type": "非进场发包",
-    "openingTimeCheckedAt": "2026-12-05T15:44:54+08:00",
+    "openingTimeCheckedAt": "2026-12-07T16:06:48+08:00",
     "changeNotices": [
       {
         "id": "2ed50ba3beba60e7a9cf416b",

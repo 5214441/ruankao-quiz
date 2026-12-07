@@ -33,6 +33,7 @@
     "4c265dd8-c901-49a8-b325-4b6dfe1d745d",
     "4c64442df6ff0ee81b30682a",
     "504689da-344e-4eac-82c1-e6c96d1b2f1f",
+    "50b028c194e7a44a497a7ae4",
     "562ada62f5bfc542983b9220",
     "57d0a296-0480-4948-83da-7c6e49a54bc7",
     "57e46da3-4202-4b65-84ef-968a52efe5d3",
@@ -74,6 +75,7 @@
     "9b3a4b6a-9b48-4e9e-aecc-5bb78351aaf8",
     "9f2f83f8-6973-4098-94d0-13d6abad5933gzgg",
     "9f52807d138f4239b48cef06",
+    "a011ba9fb79f4704800c1e79",
     "a024e147-84df-4516-a7c1-fc4ce0cd77ef",
     "a2e26bcebc8dd7d1d9fe987e",
     "a2ee8fdc-5b0b-4a6f-a991-e238998a3506",
@@ -108,6 +110,7 @@
     "e7c7fed1-ea96-46ca-9a92-8ac2f13f32eb",
     "ea23aef958a034f4832a489a",
     "ea3dc29f1d143eaa8b32baf5",
+    "f2e07d276f975c5e984e2488",
     "f5932563-9a15-49ba-bb7e-1e405609621f",
     "f5a1863ecad198fab7755f14",
     "f73f02ca3b4127b6f111bce2",
@@ -116,18 +119,25 @@
     "f984d3682aeeb705bf932a1b",
     "fc18d342-fb69-4676-b4b6-b650236881a0"
   ],
-  "lastNotificationAt": "2026-12-04T21:54:40+08:00",
+  "lastNotificationAt": "2026-12-07T16:06:50+08:00",
   "lastFailureAlertDate": null,
   "lastBootstrapAt": "2026-07-25T14:02:42+08:00",
   "lastNotificationProjectIds": [
-    "6df9b2b8-785f-4eaf-94a3-69bd233808b3",
-    "28cb7b2eb5c33faa6f6d04fb",
-    "7014a9a0-5662-48af-b197-f9eed2dc12c2gzgg",
-    "2ed50ba3beba60e7a9cf416b"
+    "f2e07d276f975c5e984e2488",
+    "50b028c194e7a44a497a7ae4",
+    "a011ba9fb79f4704800c1e79"
   ],
   "scopeVersion": "huoqiu-all-2026-11-radar3",
   "lastScopeBootstrapAt": "2026-11-23T23:34:54+08:00",
   "timeSnapshots": {
+    "f2e07d276f975c5e984e2488": {
+      "deadline": "",
+      "openingTime": ""
+    },
+    "50b028c194e7a44a497a7ae4": {
+      "deadline": "",
+      "openingTime": ""
+    },
     "6df9b2b8-785f-4eaf-94a3-69bd233808b3": {
       "deadline": "2026-12-28T09:00:00+08:00",
       "openingTime": "2026-12-28T09:00:00+08:00"
