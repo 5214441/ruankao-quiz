@@ -411,6 +411,22 @@ def main() -> int:
             except Exception as exc:
                 print(f"[WARN] 抓取失败提醒发送失败：{exc}", file=sys.stderr)
 
+    # Failed fetches must not be reported as days with no new projects.
+    # Preserve notification cursors so new notices can be sent after recovery.
+    if fetch_outcome == "failure":
+        update_status(
+            config,
+            channelConfigured=channel_configured,
+            status="fetch_failed",
+            statusText=str(meta.get("lastAttemptStatus") or "本轮官网抓取失败，沿用历史项目")[:240],
+            lastCheckAt=now_iso(),
+            matchedProjectCount=len(matches),
+            pendingCount=0,
+            lastNotificationAt=state.get("lastNotificationAt"),
+        )
+        print("[WARN] 本轮招标抓取失败；保留历史数据与去重状态，不能据此判断没有新公告。")
+        return 0
+
     new_projects = [item for item in matches if item["id"] not in known]
     changed_project_ids = {
         item.get("relatedProjectId") for item in new_projects if item.get("noticeKind") == "change"

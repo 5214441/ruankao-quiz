@@ -270,7 +270,10 @@ def browser_urls(max_pages=4, max_links=240):
             page = browser.new_page(locale="zh-CN", ignore_https_errors=True)
             for url in LIST_URLS[:-1]:
                 try:
-                    page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                    response = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                    if response and response.status >= 400:
+                        print(f"[WARN] 浏览器列表 HTTP {response.status}: {url}")
+                        continue
                     page.wait_for_timeout(4500)
                     for page_no in range(max_pages):
                         found = page.locator("a[href]").evaluate_all("els => els.map(e => e.href)")
@@ -391,7 +394,18 @@ def run(no_browser=False, max_new=200):
     seeds = jsonread(SEEDS, [])
     session = requests.Session()
     session.headers.update(HEADERS)
-    urls = list(dict.fromkeys([*seeds, *enumerate_urls(session), *([] if no_browser else browser_urls())]))
+    # Historical seed links cannot substitute for current announcement discovery.
+    discovered = list(dict.fromkeys([
+        *enumerate_urls(session),
+        *([] if no_browser else browser_urls()),
+    ]))
+    if not discovered:
+        session.close()
+        raise RuntimeError(
+            "官网列表未发现可识别的开标/中标公告链接（可能为 HTTP 403 或页面变化）。"
+            "保留上次成功采集的数据，禁止把历史种子当成新更新。"
+        )
+    urls = list(dict.fromkeys([*discovered, *seeds]))
     new_count, errors = 0, 0
     renderer = DetailBrowser() if not no_browser else None
     for url in urls:
@@ -446,6 +460,7 @@ def run(no_browser=False, max_new=200):
         "coverage": "霍邱县；仅已公开且成功采集的官方页面，不能代表全部投标活动",
     }
     atomic_write(DATA, bundle)
+    session.close()
     print(f"[OK] 官方记录 {total}，报价行 {len(bundle['bids'])}，企业 {len(bundle['companies'])}，本轮新增或重取 {new_count}")
     return bundle
 
