@@ -2,8 +2,8 @@
   "version": "2.0.0",
   "enabled": true,
   "channelConfigured": true,
-  "status": "no_new",
-  "statusText": "本次未发现新的霍邱项目",
+  "status": "fetch_failed",
+  "statusText": "自动更新失败，已保留旧数据：官方交易查询页和浏览器均未提取到有效公告链接。来源诊断：https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html: HTTP 403；https://ggzy.lu",
   "scheduleText": "每天北京时间08:17、11:17、14:17、17:17、20:17",
   "keywords": [
     "土地复垦",
@@ -60,7 +60,7 @@
     "霍邱县",
     "霍邱"
   ],
-  "lastCheckAt": "2026-12-14T21:59:08+08:00",
+  "lastCheckAt": "2026-12-15T00:57:18+08:00",
   "matchedProjectCount": 87,
   "pendingCount": 0,
   "lastNotificationAt": "2026-12-07T16:06:50+08:00"
