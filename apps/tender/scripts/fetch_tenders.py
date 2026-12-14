@@ -722,14 +722,15 @@ def build_projects(
     return output
 
 
-def scrape() -> tuple[list[dict], list[dict], str]:
+def scrape(diagnostics: list[dict] | None = None) -> tuple[list[dict], list[dict], str]:
     config = load_json(CONFIG_FILE, {})
     source_urls = config.get("sourceUrls") or DEFAULT_SOURCE_URLS
     excluded = config.get("excludedTerms", EXCLUDED_DEFAULT)
     allowed_categories = set(config.get("categories", ["房建", "市政", "公路", "水利"]))
     allowed_regions = set(config.get("fetchRegions") or config.get("regions", []))
 
-    diagnostics: list[dict] = []
+    # Caller owns diagnostics, so unsuccessful attempts preserve HTTP evidence.
+    diagnostics = diagnostics if diagnostics is not None else []
     session = make_session()
 
     candidates = requests_candidates(session, source_urls, diagnostics)
@@ -750,7 +751,23 @@ def scrape() -> tuple[list[dict], list[dict], str]:
             print(f"[WARN] 浏览器候选列表抓取失败，将使用普通请求的结果：{exc}")
 
     if not candidates:
-        raise RuntimeError("交易查询页与浏览器渲染均未提取到工程建设招标公告链接。")
+        failures = []
+        for record in diagnostics:
+            source = record.get("url", record.get("mode", "未知来源"))
+            status = record.get("httpStatus")
+            error = record.get("error")
+            count = record.get("candidateCount")
+            reason = (
+                f"HTTP {status}" if status and int(status) >= 400
+                else str(error)[:100] if error
+                else f"候选链接 {count}" if count is not None else "无有效链接"
+            )
+            failures.append(f"{source}: {reason}")
+        summary = "；".join(failures[-12:])[:1200] if failures else "未获得来源响应"
+        raise RuntimeError(
+            "官方交易查询页和浏览器均未提取到有效公告链接。"
+            f"来源诊断：{summary}。可能是官网访问限制或页面结构变化。"
+        )
 
     projects = build_projects(
         session,
@@ -860,7 +877,7 @@ def main() -> int:
     diagnostics: list[dict] = []
 
     try:
-        fresh, diagnostics, used_source = scrape()
+        fresh, diagnostics, used_source = scrape(diagnostics)
         merged, new_count = merge(old_projects, fresh, int(config.get("keepDays", 180)))
         try:
             checked, resolved = backfill_opening_times(merged)
@@ -881,8 +898,8 @@ def main() -> int:
             "count": len(merged),
             "newCount": new_count,
             "status": f"自动更新成功，本次新增 {new_count} 个项目",
-            "updateSchedule": "每天北京时间09:17和11:17",
-            "sourceDiagnostics": diagnostics[-8:],
+            "updateSchedule": config.get("updateTime", "每日自动更新"),
+            "sourceDiagnostics": diagnostics[-12:],
             "openingTimeBackfillChecked": checked,
             "openingTimeBackfillResolved": resolved,
         }
@@ -899,8 +916,8 @@ def main() -> int:
             "lastAttemptAt": now_iso(),
             "lastAttemptStatus": f"自动更新失败，已保留旧数据：{exc}",
             "status": "今日自动抓取失败，页面当前显示上一次成功数据",
-            "updateSchedule": "每天北京时间09:17和11:17",
-            "sourceDiagnostics": diagnostics[-8:],
+            "updateSchedule": config.get("updateTime", "每日自动更新"),
+            "sourceDiagnostics": diagnostics[-12:],
         })
         write_json(META_FILE, meta)
         print(f"[ERROR] {exc}", file=sys.stderr)
