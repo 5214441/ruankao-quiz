@@ -486,7 +486,8 @@ function renderMonitor(){
   const statusMap = {
     waiting:["等待运行","waiting"],ready:["监控正常","ok"],no_new:["监控正常","ok"],
     sent:["已推送","sent"],test_ok:["测试成功","sent"],not_configured:["待配置","warning"],
-    pending:["待推送","warning"],error:["推送失败","error"],disabled:["已停用","error"]
+    pending:["待推送","warning"],error:["推送失败","error"],
+    fetch_failed:["抓取失败","error"],disabled:["已停用","error"]
   };
   const [label,cls] = statusMap[monitor.status] || ["状态未知","waiting"];
   $("monitorBadge").textContent = label;
