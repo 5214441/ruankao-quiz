@@ -20,6 +20,29 @@ jobs:
           python-version: "3.12"
       - name: 安装依赖
         run: pip install -r requirements.txt
+      - name: 公开来源连通性诊断（仅测试，失败不影响回归测试）
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import requests
+          from bs4 import BeautifulSoup
+          sources = [
+              "https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html",
+              "https://www.ahtba.org.cn/site/trade/affiche/gotoTradeList?affiche=A01&classify=A&tradeType=01",
+          ]
+          for url in sources:
+              try:
+                  res = requests.get(url, timeout=18)
+                  soup = BeautifulSoup(res.text, "html.parser")
+                  links = [
+                      a.get("href") for a in soup.select('a[href*="/site/trade/affiche/detail/"]')
+                  ]
+                  print("SOURCE", url, "HTTP", res.status_code, "bytes", len(res.content),
+                        "alternative_detail_links", len(links), flush=True)
+                  print("SAMPLE", links[:3], flush=True)
+              except Exception as exc:
+                  print("SOURCE_ERROR", url, type(exc).__name__, str(exc)[:200], flush=True)
+          PY
       - name: 检查语法
         run: python -m compileall -q apps/tender/scripts apps/tender/tests
       - name: 前端 JavaScript 语法检查
