@@ -2,7 +2,7 @@
   "version": "2.1.0",
   "success": false,
   "updatedAt": "2026-12-07T16:06:48+08:00",
-  "lastAttemptAt": "2026-12-16T03:31:19+08:00",
+  "lastAttemptAt": "2026-12-16T19:44:45+08:00",
   "lastAttemptStatus": "自动更新失败，已保留旧数据：官方交易查询页和浏览器均未提取到有效公告链接。来源诊断：https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001008/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/001008/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/jyxx/jysearch.html: HTTP 403；https://ggzy.luan.gov.cn/: HTTP 403。可能是官网访问限制或页面结构变化。",
   "sourceName": "六安市公共资源交易中心",
   "sourceUrl": "https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html",
@@ -16,42 +16,42 @@
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html",
       "httpStatus": 403,
-      "bytes": 2453,
+      "bytes": 2454,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html"
     },
     {
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html",
       "httpStatus": 403,
-      "bytes": 2453,
+      "bytes": 2454,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html"
     },
     {
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html",
       "httpStatus": 403,
-      "bytes": 2453,
+      "bytes": 2454,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html"
     },
     {
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/jyxx/001008/jysearch.html",
       "httpStatus": 403,
-      "bytes": 2453,
+      "bytes": 2454,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ggzy.luan.gov.cn/jyxx/001008/jysearch.html"
     },
     {
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/jyxx/jysearch.html",
       "httpStatus": 403,
-      "bytes": 2453,
+      "bytes": 2454,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ggzy.luan.gov.cn/jyxx/jysearch.html"
     },
     {
       "mode": "requests",
       "url": "https://ggzy.luan.gov.cn/",
       "httpStatus": 403,
-      "bytes": 2453,
+      "bytes": 2454,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ggzy.luan.gov.cn/"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/001001/jysearch.html",
       "httpStatus": 403,
       "title": "",
-      "bodyTextLength": 154,
+      "bodyTextLength": 155,
       "rawAnchorCount": 0,
       "candidateCount": 0
     },
@@ -68,7 +68,7 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/001002/jysearch.html",
       "httpStatus": 403,
       "title": "",
-      "bodyTextLength": 154,
+      "bodyTextLength": 155,
       "rawAnchorCount": 0,
       "candidateCount": 0
     },
@@ -77,7 +77,7 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/001005/jysearch.html",
       "httpStatus": 403,
       "title": "",
-      "bodyTextLength": 154,
+      "bodyTextLength": 155,
       "rawAnchorCount": 0,
       "candidateCount": 0
     },
@@ -86,7 +86,7 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/001008/jysearch.html",
       "httpStatus": 403,
       "title": "",
-      "bodyTextLength": 154,
+      "bodyTextLength": 155,
       "rawAnchorCount": 0,
       "candidateCount": 0
     },
@@ -95,7 +95,7 @@
       "url": "https://ggzy.luan.gov.cn/jyxx/jysearch.html",
       "httpStatus": 403,
       "title": "",
-      "bodyTextLength": 154,
+      "bodyTextLength": 155,
       "rawAnchorCount": 0,
       "candidateCount": 0
     },
@@ -104,7 +104,7 @@
       "url": "https://ggzy.luan.gov.cn/",
       "httpStatus": 403,
       "title": "",
-      "bodyTextLength": 154,
+      "bodyTextLength": 155,
       "rawAnchorCount": 0,
       "candidateCount": 0
     }
