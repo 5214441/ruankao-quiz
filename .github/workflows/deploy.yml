@@ -4,10 +4,6 @@ on:
   push:
     branches: ["main"]
 
-  schedule:
-    # 北京时间 08:17、11:17、14:17、17:17、20:17
-    - cron: "17 0,3,6,9,12 * * *"
-
   workflow_dispatch:
     inputs:
       send_test:
